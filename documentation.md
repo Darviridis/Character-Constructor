@@ -160,7 +160,6 @@ Attributes that define the character's intellectual potential, thinking patterns
 Attributes that define the character's ability to regulate their behavior, follow plans, overcome difficulties, and achieve goals.
 
 - **Discipline** — Undisciplined ↔ Disciplined.
-- **Self-Control** — Impulsive ↔ Self-Controlled.
 - **Determination** — Aimless ↔ Determined.
 - **Persistence** — Easily Gives Up ↔ Persistent.
 - **Patience** — Impatient ↔ Patient.
