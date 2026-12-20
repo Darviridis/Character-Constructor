@@ -121,3 +121,107 @@ Overall rating: Unfavorable ↔ Favorable adulthood
 - **Social Life** — Unsatisfactory ↔ Fulfilling.
 - **Life Stability** — Unstable ↔ Stable.
 
+
+# **Character Attributes**
+
+## **1. Personality and Temperament**
+
+Attributes that define the character's fundamental personality traits, emotional temperament, and general behavioral tendencies.
+
+- **Risk Tolerance** — Cautious ↔ Risk-Taking.
+- **Emotional Expressiveness** — Emotionally Reserved ↔ Emotionally Expressive.
+- **Introversion / Extraversion** — Introverted ↔ Extroverted.
+- **Emotional Stability** — Anxious ↔ Emotionally Stable.
+- **Sensitivity** — Resilient ↔ Sensitive and Vulnerable.
+- **Activity Level** — Passive ↔ Active.
+- **Self-Confidence** — Insecure ↔ Self-Confident.
+- **Independence** — Dependent on Others ↔ Independent.
+- **Curiosity** — Indifferent ↔ Curious.
+- **Adaptability** — Inflexible ↔ Adaptable.
+
+## **2. Thinking and Intellectual Abilities**
+
+Attributes that define the character's intellectual potential, thinking patterns, information processing, and ability to learn.
+
+- **Intellectual Abilities** — Low ↔ High.
+- **Critical Thinking** — Conformist ↔ Critical Thinker.
+- **Decision-Making Approach** — Emotion-Driven ↔ Logic-Driven.
+- **Long-Term Thinking** — Absent ↔ Well-Developed.
+- **Love of Learning** — Dislikes Learning ↔ Enjoys Acquiring Knowledge.
+- **Memory** — Poor ↔ Excellent.
+- **Attention to Detail** — Inattentive ↔ Attentive.
+- **Creativity** — Low ↔ High.
+- **Learning Speed** — Slow ↔ Fast.
+
+## **3. Willpower, Self-Control, and Organization**
+
+Attributes that define the character's ability to regulate their behavior, follow plans, overcome difficulties, and achieve goals.
+
+- **Discipline** — Undisciplined ↔ Disciplined.
+- **Self-Control** — Impulsive ↔ Self-Controlled.
+- **Determination** — Aimless ↔ Determined.
+- **Persistence** — Easily Gives Up ↔ Persistent.
+- **Patience** — Impatient ↔ Patient.
+- **Stubbornness** — Accommodating ↔ Stubborn.
+- **Perfectionism** — Non-Perfectionist ↔ Perfectionist.
+- **Consistency** — Chaotic ↔ Consistent.
+- **Neatness** — Messy ↔ Neat.
+
+## **4. Social Qualities and Interpersonal Behavior**
+
+Attributes that define the character's attitude toward other people, social behavior, and ability to establish and maintain relationships.
+
+- **Trust in Others** — Distrustful ↔ Trusting.
+- **Empathy** — Lacking Empathy ↔ Highly Empathetic.
+- **Altruism** — Selfish ↔ Altruistic.
+- **Generosity** — Greedy ↔ Generous.
+- **Politeness and Tact** — Rude and Tactless ↔ Polite and Tactful.
+- **Cooperativeness** — Prefers Acting Alone ↔ Cooperative.
+- **Competitiveness** — Prefers Cooperation ↔ Highly Competitive.
+- **Need for Belonging** — Little Need for Group Belonging ↔ Strong Need for Group Belonging.
+- **Need for Approval** — Little Need for Approval ↔ Strong Need for Others' Approval.
+- **Need for Recognition** — Little Desire for Recognition ↔ Strong Desire for Recognition.
+- **Conflict Proneness** — Avoids Conflict ↔ Conflict-Prone.
+- **Charisma** — Low ↔ High.
+
+## **5. Moral Qualities and Values**
+
+Attributes that define the character's moral principles, attitude toward justice, and willingness to uphold personal values.
+
+- **Principled Behavior** — Opportunistic ↔ Principled.
+- **Honesty** — Dishonest ↔ Honest.
+- **Sense of Justice** — Weak ↔ Strong.
+- **Manipulativeness** — Straightforward ↔ Manipulative.
+
+## **6. Ambitions and Social Aspirations**
+
+Attributes that define the character's ambitions, attitude toward authority, success, competition, and social position.
+
+- **Ambition** — Unambitious ↔ Ambitious.
+- **Leadership Aspiration** — Prefers Following ↔ Aspires to Lead.
+
+## **7. Negative Emotional and Behavioral Tendencies**
+
+Attributes that define the character's susceptibility to negative emotions and destructive behavioral patterns.
+
+- **Vengefulness and Grudge-Holding** — Forgiving ↔ Vengeful and Grudge-Holding.
+- **Jealousy** — Not Jealous ↔ Jealous.
+- **Envy** — Not Envious ↔ Envious.
+
+## **8. Appearance and Physical Attributes**
+
+Attributes that define the character's physical appearance, physical capabilities, and overall health.
+
+### **8.1. Appearance**
+
+\- **Physical Attractiveness** — Unattractive ↔ Attractive.
+
+### **8.2. Physical Abilities**
+
+- **Physical Strength** — Weak ↔ Strong.
+- **Endurance** — Low ↔ High.
+- **Agility** — Clumsy ↔ Agile.
+- **Coordination** — Poor ↔ Good.
+
+
+
