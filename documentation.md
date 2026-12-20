@@ -128,7 +128,9 @@ Overall rating: Unfavorable ↔ Favorable adulthood
 
 Attributes that define the character's fundamental personality traits, emotional temperament, and general behavioral tendencies.
 
-- **Risk Tolerance** — Cautious ↔ Risk-Taking.
+- **Opportunism** — High ↔ Low.
+- **Caution** — Cautious ↔ Risk-Taking.
+- **Aggression** — High ↔ Low.
 - **Emotional Expressiveness** — Emotionally Reserved ↔ Emotionally Expressive.
 - **Introversion / Extraversion** — Introverted ↔ Extroverted.
 - **Emotional Stability** — Anxious ↔ Emotionally Stable.
