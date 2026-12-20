@@ -29,11 +29,11 @@ Overall rating: Unfavorable ↔ Favorable childhood
 
 ### **1.3. Social Environment**
 
-\- **Peer Relationships** — Poor ↔ Good.
+- **Peer Relationships** — Poor ↔ Good.
 
 ### **1.4. Development and Opportunities**
 
-\- **Development Opportunities** — Limited ↔ Extensive.
+- **Development Opportunities** — Limited ↔ Extensive.
 
 ## **2. Adolescence**
 
@@ -215,7 +215,7 @@ Attributes that define the character's physical appearance, physical capabilitie
 
 ### **8.1. Appearance**
 
-\- **Physical Attractiveness** — Unattractive ↔ Attractive.
+- **Physical Attractiveness** — Unattractive ↔ Attractive.
 
 ### **8.2. Physical Abilities**
 
